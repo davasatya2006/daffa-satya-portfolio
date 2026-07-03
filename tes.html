@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+  <title>Daffa Satya Irwansyah | Backend Developer Portfolio</title>
+
+  <!-- ══════════════════════ SEO META TAGS ══════════════════════ -->
+  <meta name="description"
+    content="Portfolio resmi Daffa Satya Irwansyah, mahasiswa Informatika di Universitas Satya Terra Bhinneka dan Backend Developer dengan keahlian MySQL, JavaScript, Python, serta Microsoft Office. Lihat proyek, sertifikat, dan perjalanan akademik di sini." />
+  <meta name="keywords"
+    content="Daffa Satya Irwansyah, Backend Developer, Portfolio Mahasiswa Informatika, MySQL Developer, JavaScript Developer, Python Developer, Universitas Satya Terra Bhinneka, Web Developer Medan" />
+  <meta name="author" content="Daffa Satya Irwansyah" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Daffa Satya Irwansyah | Backend Developer Portfolio" />
+  <meta property="og:description"
+    content="Mahasiswa Informatika dan Backend Developer dengan keahlian MySQL, JavaScript, Python, dan Microsoft Office. Jelajahi proyek dan pencapaian akademik saya." />
+  <meta property="og:image" content="Assets/dapa.jpeg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="Assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="Assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="Assets/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="Assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#006162" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            /* Dark tokens */
+            "dm-bg": "#181c1e",
+            "dm-surface": "#1d2123",
+            "dm-surface-high": "#282b2d",
+            "dm-surface-highest": "#333739",
+            "dm-border": "rgba(190,201,200,0.15)",
+            "dm-primary": "#89d3d4",
+            "dm-primary-dim": "#a5eff0",
+            "dm-on-primary": "#002020",
+            "dm-text": "#eef1f3",
+            "dm-muted": "#bec9c8",
+            "dm-accent": "#2c7a7b",
+            "dm-tertiary": "#ffb693",
+            /* Light tokens */
+            "lm-bg": "#f0f7f7",
+            "lm-surface": "#ffffff",
+            "lm-surface-high": "#e8f4f4",
+            "lm-surface-highest": "#d4ecec",
+            "lm-border": "rgba(0,97,98,0.15)",
+            "lm-primary": "#006162",
+            "lm-primary-dim": "#004f50",
+            "lm-on-primary": "#ffffff",
+            "lm-text": "#0a1a1a",
+            "lm-muted": "#4a6a6b",
+            "lm-accent": "#cce8e8",
+            "lm-tertiary": "#8b4513",
+          },
+          fontFamily: { sans: ["Inter", "sans-serif"] },
+          maxWidth: { "7xl": "1200px" },
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  
+  <style>
+    /* ============================================================
+   style.css — Portfolio.AI
+   ============================================================ */
+
+/* ── Base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.35s, color 0.35s;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* ============================================================
+   DARK MODE
+   ============================================================ */
+html.dark body                    { background: #181c1e; color: #eef1f3; }
+html.dark .nav-bar                { background: rgba(24,28,30,0.85); border-color: rgba(190,201,200,0.1); }
+html.dark .glass-card             { background: rgba(45,49,51,0.45); border-color: rgba(111,121,121,0.2); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+html.dark .section-alt            { background: #1b1f21; }
+html.dark .section-alt2           { background: #1d2123; }
+html.dark .primary-color          { color: #89d3d4; }
+html.dark .primary-bg             { background: #89d3d4; color: #002020; }
+html.dark .primary-bg:hover       { background: #a5eff0; }
+html.dark .primary-outline        { border-color: #89d3d4; color: #89d3d4; }
+html.dark .primary-outline:hover  { background: rgba(137,211,212,0.1); }
+html.dark .muted-text             { color: #bec9c8; }
+html.dark .card-bg                { background: #1d2123; }
+html.dark .input-bg               { background: #1d2123; border-color: rgba(190,201,200,0.2); color: #eef1f3; }
+html.dark .input-bg:focus         { border-color: #89d3d4; box-shadow: 0 0 0 3px rgba(137,211,212,0.2); outline: none; }
+html.dark .contact-left           { background: #2c7a7b; color: #c1ffff; }
+html.dark .on-surface             { color: #eef1f3; }
+html.dark .avatar-bg              { background: #2c7a7b; color: #c1ffff; }
+html.dark .stat-card              { background: #1d2123; }
+html.dark .review-card            { background: #1d2123; border-color: rgba(255,255,255,.05); }
+html.dark .stars-header           { color: #89d3d4; }
+html.dark .mode-toggle            { background: #282b2d; color: #89d3d4; border-color: rgba(137,211,212,0.3); }
+html.dark .timeline-dot-active    { background: #89d3d4; box-shadow: 0 0 12px rgba(137,211,212,0.5); }
+html.dark .timeline-dot           { background: #8e9192; }
+html.dark .timeline-line          { border-color: rgba(142,145,146,0.3); }
+html.dark .badge-active           { background: rgba(137,211,212,0.15); border-color: rgba(137,211,212,0.25); color: #89d3d4; }
+html.dark .badge-inactive         { background: #333739; color: #bec9c8; }
+html.dark .date-badge             { background: #333739; color: #bec9c8; border-color: rgba(190,201,200,0.1); }
+html.dark .cert-icon-bg           { background: rgba(137,211,212,0.15); border-color: rgba(137,211,212,0.3); color: #89d3d4; }
+html.dark .skill-icon-bg          { background: rgba(137,211,212,0.12); color: #89d3d4; }
+html.dark .skill-card:hover       { box-shadow: 0 14px 32px rgba(137,211,212,0.16); }
+html.dark .footer-bar             { background: #1b1f21; border-color: rgba(190,201,200,0.1); }
+html.dark .nav-link               { color: #bec9c8; }
+html.dark .nav-link:hover         { color: #89d3d4; }
+html.dark .nav-link.active        { color: #89d3d4; border-color: #89d3d4; }
+html.dark .submit-star-idle       { color: #475569; }
+html.dark .success-msg            { color: #89d3d4; }
+html.dark .rating-stars-disp      { color: gold; }
+html.dark .section-title-star     { color: #89d3d4; }
+html.dark .social-link            { background: rgba(255,255,255,0.12); color: #c1ffff; }
+html.dark .social-link:hover      { background: #89d3d4; color: #002020; }
+html.dark .cert-modal-overlay     { background: rgba(0,0,0,0.75); }
+html.dark .cert-modal-box         { background: rgba(29,33,35,0.97); border-color: rgba(111,121,121,0.25); }
+html.dark .cert-modal-close       { color: #bec9c8; }
+html.dark .cert-modal-close:hover { color: #89d3d4; }
+html.dark .cert-modal-nav         { background: rgba(137,211,212,0.12); color: #89d3d4; border-color: rgba(137,211,212,0.25); }
+html.dark .cert-modal-nav:hover   { background: rgba(137,211,212,0.22); }
+html.dark .cert-card:hover        { box-shadow: 0 16px 36px rgba(137,211,212,0.18); }
+html.dark .hero-name               { --name-shine: rgba(165,239,240,0.95); }
+html.dark .mobile-menu             { background: rgba(24,28,30,0.98); border-color: rgba(190,201,200,0.1); }
+html.dark .mobile-nav-link         { color: #bec9c8; border-color: rgba(190,201,200,0.08); }
+html.dark .mobile-nav-link:hover   { color: #89d3d4; }
+html.dark .mobile-menu-btn         { color: #89d3d4; }
+html.dark .role-badge-text         { color: #89d3d4; border-color: rgba(137,211,212,0.35); background: rgba(137,211,212,0.08); }
+html.dark .role-badge-line         { background: linear-gradient(90deg, transparent, rgba(137,211,212,0.5), transparent); }
+html.dark .cert-card-bg            { background-color: #282b2d; }
+html.dark .cert-card-overlay       { background: linear-gradient(to top, rgba(10,14,15,0.95) 0%, rgba(10,14,15,0.55) 55%, rgba(10,14,15,0.15) 100%); }
+html.dark .cert-card-body          { color: #eef1f3; }
+html.dark .cert-card-badge         { color: #a5eff0; }
+
+/* ============================================================
+   LIGHT MODE
+   ============================================================ */
+html.light body                   { background: #f0f7f7; color: #0a1a1a; }
+html.light .nav-bar               { background: rgba(240,247,247,0.9); border-color: rgba(0,97,98,0.12); }
+html.light .glass-card            { background: rgba(255,255,255,0.85); border-color: rgba(0,97,98,0.12); box-shadow: 0 8px 32px rgba(0,97,98,0.08); }
+html.light .section-alt           { background: #e8f4f4; }
+html.light .section-alt2          { background: #f0f7f7; }
+html.light .primary-color         { color: #006162; }
+html.light .primary-bg            { background: #006162; color: #ffffff; }
+html.light .primary-bg:hover      { background: #004f50; }
+html.light .primary-outline       { border-color: #006162; color: #006162; }
+html.light .primary-outline:hover { background: rgba(0,97,98,0.07); }
+html.light .muted-text            { color: #4a6a6b; }
+html.light .card-bg               { background: #ffffff; }
+html.light .input-bg              { background: #f0f7f7; border-color: rgba(0,97,98,0.2); color: #0a1a1a; }
+html.light .input-bg:focus        { border-color: #006162; box-shadow: 0 0 0 3px rgba(0,97,98,0.12); outline: none; }
+html.light .contact-left          { background: #006162; color: #e8f4f4; }
+html.light .on-surface            { color: #0a1a1a; }
+html.light .avatar-bg             { background: #006162; color: #ffffff; }
+html.light .stat-card             { background: #ffffff; }
+html.light .review-card           { background: #ffffff; border-color: rgba(0,97,98,0.08); }
+html.light .stars-header          { color: #006162; }
+html.light .mode-toggle           { background: #ffffff; color: #006162; border-color: rgba(0,97,98,0.25); }
+html.light .timeline-dot-active   { background: #006162; box-shadow: 0 0 12px rgba(0,97,98,0.3); }
+html.light .timeline-dot          { background: #9aadad; }
+html.light .timeline-line         { border-color: rgba(0,97,98,0.2); }
+html.light .badge-active          { background: rgba(0,97,98,0.1); border-color: rgba(0,97,98,0.2); color: #006162; }
+html.light .badge-inactive        { background: #e8f4f4; color: #4a6a6b; }
+html.light .date-badge            { background: #e8f4f4; color: #4a6a6b; border-color: rgba(0,97,98,0.1); }
+html.light .cert-icon-bg          { background: rgba(0,97,98,0.1); border-color: rgba(0,97,98,0.2); color: #006162; }
+html.light .skill-icon-bg         { background: rgba(0,97,98,0.08); color: #006162; }
+html.light .skill-card:hover      { box-shadow: 0 14px 32px rgba(0,97,98,0.12); }
+html.light .footer-bar            { background: #e8f4f4; border-color: rgba(0,97,98,0.1); }
+html.light .nav-link              { color: #4a6a6b; }
+html.light .nav-link:hover        { color: #006162; }
+html.light .nav-link.active       { color: #006162; border-color: #006162; }
+html.light .submit-star-idle      { color: #c0cece; }
+html.light .success-msg           { color: #006162; }
+html.light .rating-stars-disp     { color: #e6a800; }
+html.light .section-title-star    { color: #006162; }
+html.light .social-link           { background: rgba(255,255,255,0.2); color: #e8f4f4; }
+html.light .social-link:hover     { background: rgba(255,255,255,0.9); color: #006162; }
+html.light .cert-modal-overlay    { background: rgba(10,26,26,0.55); }
+html.light .cert-modal-box        { background: rgba(255,255,255,0.98); border-color: rgba(0,97,98,0.18); }
+html.light .cert-modal-close      { color: #4a6a6b; }
+html.light .cert-modal-close:hover{ color: #006162; }
+html.light .cert-modal-nav        { background: rgba(0,97,98,0.08); color: #006162; border-color: rgba(0,97,98,0.2); }
+html.light .cert-modal-nav:hover  { background: rgba(0,97,98,0.16); }
+html.light .cert-card:hover       { box-shadow: 0 16px 36px rgba(0,97,98,0.14); }
+html.light .hero-name              { --name-shine: rgba(0,97,98,0.85); }
+html.light .mobile-menu            { background: rgba(255,255,255,0.98); border-color: rgba(0,97,98,0.12); }
+html.light .mobile-nav-link        { color: #4a6a6b; border-color: rgba(0,97,98,0.08); }
+html.light .mobile-nav-link:hover  { color: #006162; }
+html.light .mobile-menu-btn        { color: #006162; }
+html.light .role-badge-text        { color: #006162; border-color: rgba(0,97,98,0.25); background: rgba(0,97,98,0.06); }
+html.light .role-badge-line        { background: linear-gradient(90deg, transparent, rgba(0,97,98,0.35), transparent); }
+html.light .cert-card-bg           { background-color: #e8f4f4; }
+html.light .cert-card-overlay      { background: linear-gradient(to top, rgba(5,20,20,0.92) 0%, rgba(5,20,20,0.5) 55%, rgba(5,20,20,0.12) 100%); }
+html.light .cert-card-body         { color: #ffffff; }
+html.light .cert-card-badge        { color: #cdeeee; }
+
+/* ============================================================
+   SHARED COMPONENTS
+   ============================================================ */
+
+/* Glass Card */
+.glass-card {
+  backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.glass-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Mode Toggle Button */
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  border: 1px solid;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.mode-toggle:hover {
+  transform: scale(1.05);
+}
+
+/* Star Rating */
+.star {
+  font-size: 36px;
+  cursor: pointer;
+  transition: transform 0.15s, color 0.15s;
+}
+.star:hover {
+  transform: scale(1.15);
+}
+.star.active {
+  color: gold;
+  text-shadow: 0 0 8px gold, 0 0 16px rgba(255, 215, 0, 0.4);
+}
+
+/* Navigation Bar */
+.nav-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid;
+  transition: background 0.35s, border-color 0.35s;
+}
+
+/* Nav Link */
+.nav-link {
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+  padding-bottom: 2px;
+}
+.nav-link.active {
+  font-weight: 700;
+  border-bottom: 2px solid;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 0.2s;
+}
+.mobile-menu-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Mobile Dropdown Menu */
+.mobile-menu {
+  border-top: 1px solid;
+  backdrop-filter: blur(14px);
+  display: flex;
+  flex-direction: column;
+}
+.mobile-menu.hidden {
+  display: none;
+}
+.mobile-nav-link {
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid;
+  transition: color 0.2s, padding-left 0.2s;
+}
+.mobile-nav-link:last-child {
+  border-bottom: none;
+}
+.mobile-nav-link:hover {
+  padding-left: 30px;
+}
+
+/* Role Badge (About section) */
+.role-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.role-badge-line {
+  height: 1px;
+  width: 36px;
+  flex-shrink: 0;
+}
+.role-badge-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  border: 1px solid;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  animation: badgePulse 3s ease-in-out infinite;
+}
+
+@keyframes badgePulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.03); }
+}
+
+/* Timeline */
+.timeline-line {
+  border-left: 2px solid;
+}
+
+/* Review Card */
+.review-card {
+  border: 1px solid;
+  border-radius: 18px;
+  padding: 24px;
+  transition: transform 0.3s;
+}
+.review-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Stat Card */
+.stat-card {
+  padding: 20px 35px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Certificate Card (clickable) */
+.cert-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cert-card:hover {
+  transform: translateY(-4px);
+}
+.cert-card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Certificate Card with Photo Background */
+.cert-card-photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  isolation: isolate;
+}
+.cert-card-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+  z-index: 0;
+}
+.cert-card-photo:hover .cert-card-bg {
+  transform: scale(1.08);
+}
+.cert-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.cert-card-body {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+.cert-card-badge {
+  letter-spacing: 0.1em;
+}
+
+/* Project Card */
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Skill Card (Skills / Tech Stack) */
+.skill-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+.skill-icon-bg {
+  transition: transform 0.3s ease;
+}
+.skill-card:hover .skill-icon-bg {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+/* Certificate Modal */
+.cert-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  backdrop-filter: blur(6px);
+  animation: fadeSlideUp 0.25s ease forwards;
+}
+.cert-modal-overlay.hidden {
+  display: none;
+}
+
+.cert-modal-box {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  border-radius: 20px;
+  border: 1px solid;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  backdrop-filter: blur(14px);
+}
+
+.cert-modal-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.cert-modal-image {
+  width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.cert-modal-frame {
+  width: 100%;
+  height: 60vh;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.cert-modal-image.hidden,
+.cert-modal-frame.hidden {
+  display: none;
+}
+
+.cert-modal-info {
+  text-align: center;
+}
+
+.cert-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.2s, transform 0.2s;
+  z-index: 1;
+}
+.cert-modal-close:hover {
+  transform: scale(1.1);
+}
+
+.cert-modal-nav {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.25s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cert-modal-nav:hover {
+  transform: scale(1.08);
+}
+
+@media (max-width: 640px) {
+  .cert-modal-box {
+    flex-direction: column;
+    padding: 20px;
+    gap: 12px;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+  .cert-modal-nav {
+    position: static;
+    width: 100%;
+  }
+  .cert-modal-content {
+    order: 2;
+  }
+  .cert-modal-frame,
+  .cert-modal-image {
+    max-height: 45vh;
+    height: 45vh;
+  }
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up  { animation: fadeSlideUp 0.65s ease forwards; }
+.delay-1  { animation-delay: 0.10s; opacity: 0; }
+.delay-2  { animation-delay: 0.25s; opacity: 0; }
+.delay-3  { animation-delay: 0.40s; opacity: 0; }
+
+/* Scroll Reveal (triggered via JS IntersectionObserver) — elements appear one by one */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  will-change: opacity, transform;
+}
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero name entrance + subtle shine sweep */
+.hero-name {
+  display: inline-block;
+  position: relative;
+  background-image: linear-gradient(100deg, currentColor 45%, var(--name-shine, rgba(137,211,212,0.9)) 50%, currentColor 55%);
+  background-size: 220% 100%;
+  background-position: 100% 0;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: nameRiseIn 0.8s ease 0.15s forwards, nameShine 2.4s ease 1.1s 1;
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+@keyframes nameRiseIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes nameShine {
+  from { background-position: 100% 0; }
+  to   { background-position: -20% 0; }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 768px) {
+  .hero-grid    { flex-direction: column; }
+  .contact-grid { flex-direction: column; }
+  .form-row     { grid-template-columns: 1fr; }
+
+  .star { font-size: 30px; }
+
+  .cert-modal-nav.cert-modal-prev,
+  .cert-modal-nav.cert-modal-next {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .role-badge-line { width: 20px; }
+  .role-badge-text { font-size: 11px; padding: 5px 12px; }
+}
+
+/* Prevent horizontal scroll on small screens */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+  </style>
+</head>
+
+<body>
+
+  <!-- ══════════════════════ NAV ══════════════════════ -->
+  <nav class="nav-bar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 h-16 md:h-20 flex justify-between items-center gap-4">
+      <div class="text-lg md:text-xl font-bold primary-color tracking-tight">Portfolio</div>
+
+      <div class="hidden md:flex items-center gap-6 lg:gap-8">
+        <a class="nav-link" href="#about" id="nav-about">About</a>
+        <a class="nav-link" href="#skills" id="nav-skills">Skills</a>
+        <a class="nav-link" href="#education" id="nav-education">Education</a>
+        <a class="nav-link active" href="#work" id="nav-work">Project</a>
+        <a class="nav-link" href="#certificates" id="nav-certificates">Certificates</a>
+        <a class="nav-link" href="#feedback" id="nav-feedback">Testimonials</a>
+        <a class="nav-link" href="#contact" id="nav-contact">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-2 md:gap-3">
+        <button class="mode-toggle" id="themeToggle" onclick="toggleTheme()">
+          <i class="fas fa-moon text-sm" id="themeIcon"></i>
+          <span id="themeLabel" class="hidden sm:inline">Dark</span>
+        </button>
+        <button class="mobile-menu-btn md:hidden" id="mobileMenuBtn" aria-label="Toggle menu">
+          <i class="fas fa-bars text-lg" id="mobileMenuIcon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div class="mobile-menu hidden md:hidden" id="mobileMenu">
+      <a class="mobile-nav-link" href="#about">About</a>
+      <a class="mobile-nav-link" href="#skills">Skills</a>
+      <a class="mobile-nav-link" href="#education">Education</a>
+      <a class="mobile-nav-link" href="#work">Project</a>
+      <a class="mobile-nav-link" href="#certificates">Certificates</a>
+      <a class="mobile-nav-link" href="#feedback">Testimonials</a>
+      <a class="mobile-nav-link" href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+
+    <!-- ══════════════════════ HERO ══════════════════════ -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-14 md:py-20 min-h-[auto] md:min-h-[820px] flex flex-col md:flex-row items-center gap-10 md:gap-16"
+      id="about">
+      <div class="flex-1 space-y-5 md:space-y-6 fade-up text-center md:text-left">
+        <span class="primary-color text-xs font-semibold tracking-[0.2em] uppercase">
+          Student at Private college
+        </span>
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold on-surface leading-tight max-w-xl mx-auto md:mx-0 hero-name" style="letter-spacing:-0.02em">
+          Daffa Satya Irwansyah
+        </h1>
+
+        <div class="role-badge inline-flex items-center gap-3 mx-auto md:mx-0">
+          <span class="role-badge-line"></span>
+          <span class="role-badge-text">
+            <i class="fas fa-code text-xs"></i> Backend Developer
+          </span>
+          <span class="role-badge-line"></span>
+        </div>
+
+        <p class="text-base md:text-lg muted-text max-w-lg leading-relaxed mx-auto md:mx-0">
+          Turning ideas into digital solutions.
+          I am Daffa Satya Irwansyah, an Informatics student at Satya Terra Bhinneka University with a strong interest
+          in software development, web technologies, and information systems. This portfolio reflects my academic
+          journey, technical skills, and passion for creating impactful technology.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 pt-2 justify-center md:justify-start">
+          <a href="#work"
+            class="primary-bg px-8 py-3 rounded-lg text-sm font-semibold shadow-lg transition-all hover:shadow-xl text-center">
+            View Projects
+          </a>
+          <a href="Assets/CV Daffa.pdf" download
+            class="primary-outline px-8 py-3 rounded-lg text-sm font-semibold border transition-colors text-center">
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <div class="flex-1 w-full flex justify-center md:justify-end fade-up delay-2">
+        <div class="relative w-full max-w-xs sm:max-w-sm md:max-w-md rounded-xl overflow-hidden shadow-2xl" style="aspect-ratio:4/5">
+          <img class="w-full h-full object-cover transition-all duration-700" style="filter:grayscale(20%)"
+            onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(20%)'" src="" />
+          <div class="absolute inset-0"
+            style="background: linear-gradient(to top, rgba(0,0,0,0.35) 0%, transparent 60%)"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ SKILLS / TECH STACK ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="skills">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2 text-center reveal">Skills &amp; Tech Stack</h2>
+        <p class="muted-text text-sm md:text-base text-center mb-12 md:mb-16 reveal">Tools and technologies I work with.</p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6">
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fas fa-database text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">MySQL</h3>
+            <p class="muted-text text-xs">Database Management</p>
+          </div>
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fab fa-js text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">JavaScript</h3>
+            <p class="muted-text text-xs">Web Scripting</p>
+          </div>
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fab fa-python text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">Python</h3>
+            <p class="muted-text text-xs">Programming Language</p>
+          </div>
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fas fa-file-excel text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">Microsoft Office</h3>
+            <p class="muted-text text-xs">Excel &amp; Word</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ EDUCATION ══════════════════════ -->
+    <section class="section-alt2 py-14 md:py-20" id="education">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2 reveal">Education Journey</h2>
+        <p class="muted-text text-sm md:text-base mb-12 md:mb-16 reveal">A timeline of my academic path and milestones.</p>
+
+        <div class="relative timeline-line ml-3 sm:ml-4 md:ml-0 pl-6 sm:pl-8">
+
+          <div class="mb-10 md:mb-12 relative reveal">
+            <div class="absolute timeline-dot-active w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5"></div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Private College</h3>
+              <span class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2025 – Present</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">Universitas Satya Terra Bhinneka</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              An active student majoring in Informatics, focusing on software development and technology innovation.
+            </p>
+          </div>
+
+          <div class="mb-10 md:mb-12 relative reveal">
+            <div class="absolute timeline-dot w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5"></div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Madrasah Aliyah Swasta</h3>
+              <span class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2022 – 2025</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">MAS Pon-pes Tahfidz Darul Quran</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              Continued education at an Islamic boarding school, balancing religious studies with academic growth.
+            </p>
+          </div>
+
+          <div class="mb-10 md:mb-12 relative reveal">
+            <div class="absolute timeline-dot w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5"></div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Sekolah Menengah Pertama (SMP)</h3>
+              <span class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2019 – 2022</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">Amanah Tahfidzul Quran</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              Began foundational religious and academic education at this institution.
+            </p>
+          </div>
+
+          <div class="relative reveal">
+            <div class="absolute timeline-dot w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5"></div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Sekolah Dasar (SD)</h3>
+              <span class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2013 – 2019</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">SDN 060948</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              Started formal education with consistently good academic achievements.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════ WORK ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="work">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-8 md:mb-10 reveal">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-1">Featured Work</h2>
+            <p class="muted-text text-sm md:text-base">A selection of recent design and development projects.</p>
+          </div>
+          <div class="flex gap-2">
+            <span class="badge-active text-xs font-semibold px-3 py-1 rounded-full border">UI/UX</span>
+            <span class="badge-inactive text-xs font-medium px-3 py-1 rounded-full">Web Dev</span>
+          </div>
+        </div>
+
+        <!--
+          PROJECT GRID — flexible layout.
+          1 project per row on mobile, 2 on tablet, 3 on large screens.
+          Simply copy a ".project-card" block below and paste it before
+          the closing </div> to add a new project — the grid will
+          automatically re-wrap without breaking the layout.
+        -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 items-stretch">
+
+          <!-- Project cards -->
+          <div class="project-card glass-card rounded-xl overflow-hidden flex flex-col h-full reveal">
+            <div class="aspect-video overflow-hidden">
+              <img class="w-full h-full object-cover opacity-90 hover:opacity-100 hover:scale-105 transition-all duration-500"
+                src="Assets/backgroundMental.jpeg" alt="Mental Health Web App" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col flex-1 space-y-3">
+              <h3 class="font-semibold on-surface text-base md:text-lg">Mental Health Awareness Site</h3>
+              <p class="muted-text text-sm flex-1">Informational website raising awareness about mental health, featuring resources and supportive content for visitors.</p>
+              <a href="https://kevinarcharios.github.io/Mental-Health" target="_blank" rel="noopener"
+                class="primary-bg inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold w-fit transition-all hover:opacity-90">
+                View Project <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card glass-card rounded-xl overflow-hidden flex flex-col h-full reveal">
+            <div class="aspect-video overflow-hidden">
+              <img class="w-full h-full object-cover opacity-90 hover:opacity-100 hover:scale-105 transition-all duration-500"
+                src="Assets/WebOrangutan.png" alt="Orangutan Conservation Web" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col flex-1 space-y-3">
+              <h3 class="font-semibold on-surface text-base md:text-lg">Orangutan Conservation Web</h3>
+              <p class="muted-text text-sm flex-1">Minimalist informational website highlighting orangutan conservation efforts and environmental awareness.</p>
+              <a href="https://davasatya2006.github.io/web-orangutan/" target="_blank" rel="noopener"
+                class="primary-bg inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold w-fit transition-all hover:opacity-90">
+                View Project <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <!--
+          ░░░ TEMPLATE: copy this block to add a new project ░░░
+          <div class="project-card glass-card rounded-xl overflow-hidden flex flex-col h-full reveal">
+            <div class="aspect-video overflow-hidden">
+              <img class="w-full h-full object-cover opacity-90 hover:opacity-100 hover:scale-105 transition-all duration-500"
+                src="Assets/your-image.jpg" alt="Project Name" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col flex-1 space-y-3">
+              <h3 class="font-semibold on-surface text-base md:text-lg">Project Name</h3>
+              <p class="muted-text text-sm flex-1">Short project description goes here.</p>
+              <a href="https://your-project-link.com" target="_blank" rel="noopener"
+                class="primary-bg inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold w-fit transition-all hover:opacity-90">
+                View Project <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+          -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CERTIFICATES ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="certificates">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2 text-center reveal">Professional Certifications</h2>
+        <p class="muted-text text-sm text-center mb-10 reveal">Click a certificate to view it in full size.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6" id="certGrid">
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal"
+            data-cert-index="0" data-cert-image="Assets/Sertifikat MOS.pdf" data-cert-title="Sertifikat MOS"
+            data-cert-issuer="Issued 2023">
+            <div class="cert-card-bg" style="background-image:url('Assets/Certificates/sertifikat-mos.jpg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <div class="cert-icon-bg w-12 h-12 rounded-full flex items-center justify-center mb-3 border">
+                <span class="material-symbols-outlined text-xl">verified</span>
+              </div>
+              <h3 class="text-base font-semibold mb-1">Sertifikat MOS</h3>
+              <p class="text-xs opacity-90 mb-3 leading-relaxed">Student Orientation Program participation certificate.</p>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2023</span>
+            </div>
+          </div>
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal"
+            data-cert-index="1" data-cert-image="Assets/Certificates/aws-architect.jpg"
+            data-cert-title="AWS Solutions Architect" data-cert-issuer="Issued 2022">
+            <div class="cert-card-bg" style="background-image:url('Assets/Certificates/aws-architect.jpg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <div class="cert-icon-bg w-12 h-12 rounded-full flex items-center justify-center mb-3 border">
+                <span class="material-symbols-outlined text-xl">terminal</span>
+              </div>
+              <h3 class="text-base font-semibold mb-1">AWS Solutions Architect</h3>
+              <p class="text-xs opacity-90 mb-3 leading-relaxed">Certified Cloud Associate for scalable architectures.</p>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2022</span>
+            </div>
+          </div>
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal"
+            data-cert-index="2" data-cert-image="Assets/Certificates/interaction-design.png"
+            data-cert-title="Interaction Design" data-cert-issuer="Issued 2021">
+            <div class="cert-card-bg" style="background-image:url('Assets/Certificates/interaction-design.png')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <div class="cert-icon-bg w-12 h-12 rounded-full flex items-center justify-center mb-3 border">
+                <span class="material-symbols-outlined text-xl">palette</span>
+              </div>
+              <h3 class="text-base font-semibold mb-1">Interaction Design</h3>
+              <p class="text-xs opacity-90 mb-3 leading-relaxed">Advanced specialization in interaction design foundations.</p>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2021</span>
+            </div>
+          </div>
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal"
+            data-cert-index="3" data-cert-image="Assets/Certificates/web-development.jpg"
+            data-cert-title="Web Development Fundamentals" data-cert-issuer="Issued 2024">
+            <div class="cert-card-bg" style="background-image:url('Assets/Certificates/web-development.jpg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <div class="cert-icon-bg w-12 h-12 rounded-full flex items-center justify-center mb-3 border">
+                <span class="material-symbols-outlined text-xl">code</span>
+              </div>
+              <h3 class="text-base font-semibold mb-1">Web Development Fundamentals</h3>
+              <p class="text-xs opacity-90 mb-3 leading-relaxed">Core training in HTML, CSS, JavaScript and responsive design.</p>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2024</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ FEEDBACK & REVIEWS ══════════════════════ -->
+    <section class="section-alt2 py-14 md:py-20" id="feedback">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+
+        <div class="text-center mb-10 md:mb-12 reveal">
+          <div class="section-title-star text-2xl md:text-3xl mb-2">★★★★★</div>
+          <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2">Testimonials</h2>
+          <p class="muted-text text-sm md:text-base">What my lecturers and teammates say about working with me.
+          </p>
+        </div>
+
+        <!-- Stats -->
+        <div class="flex justify-center gap-4 md:gap-5 flex-wrap mb-12 md:mb-14 reveal">
+          <div class="stat-card glass-card rounded-2xl">
+            <p class="text-2xl md:text-3xl font-bold primary-color mb-1">4.9</p>
+            <span class="muted-text text-sm">Rating</span>
+          </div>
+          <div class="stat-card glass-card rounded-2xl">
+            <p class="text-2xl md:text-3xl font-bold primary-color mb-1">5+</p>
+            <span class="muted-text text-sm">Projects</span>
+          </div>
+          <div class="stat-card glass-card rounded-2xl">
+            <p class="text-2xl md:text-3xl font-bold primary-color mb-1">100%</p>
+            <span class="muted-text text-sm">Commitment</span>
+          </div>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 mb-12 md:mb-14" id="reviewsContainer">
+
+          <div class="review-card glass-card reveal">
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
+                BP</div>
+              <div>
+                <p class="font-semibold on-surface text-sm">Bapak Pratama, S.Kom., M.T.</p>
+                <p class="muted-text text-xs">Dosen Pemrograman Web</p>
+              </div>
+            </div>
+            <p class="muted-text text-sm leading-relaxed mb-3">
+              Daffa adalah mahasiswa yang rajin dan punya rasa ingin tahu tinggi. Logika pemrogramannya berkembang
+              pesat setiap semester.
+            </p>
+            <div class="rating-stars-disp text-lg">★★★★★</div>
+          </div>
+
+          <div class="review-card glass-card reveal">
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
+                RF</div>
+              <div>
+                <p class="font-semibold on-surface text-sm">Rizky Fadillah</p>
+                <p class="muted-text text-xs">Teman Tim Proyek</p>
+              </div>
+            </div>
+            <p class="muted-text text-sm leading-relaxed mb-3">
+              Kerja sama dengan Daffa selalu lancar. Dia komunikatif dan selalu menyelesaikan bagiannya tepat waktu
+              saat kita garap proyek bersama.
+            </p>
+            <div class="rating-stars-disp text-lg">★★★★★</div>
+          </div>
+
+          <div class="review-card glass-card reveal">
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
+                SA</div>
+              <div>
+                <p class="font-semibold on-surface text-sm">Sarah Amelia</p>
+                <p class="muted-text text-xs">Teman Sekelas</p>
+              </div>
+            </div>
+            <p class="muted-text text-sm leading-relaxed mb-3">
+              Daffa selalu siap membantu teman yang kesulitan memahami materi. Penjelasannya mudah dimengerti dan
+              sabar banget.
+            </p>
+            <div class="rating-stars-disp text-lg">★★★★★</div>
+          </div>
+
+        </div>
+
+        <!-- Feedback Form -->
+        <div class="max-w-2xl mx-auto glass-card rounded-2xl p-6 sm:p-8 md:p-10 reveal">
+          <h3 class="text-lg md:text-xl font-semibold on-surface text-center mb-7">Leave a Testimonial</h3>
+          <form id="feedbackForm">
+            <div class="mb-5">
+              <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="text"
+                id="feedbackName" placeholder="Your name" required />
+            </div>
+            <div class="mb-5">
+              <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-3">Your Rating</label>
+              <div class="flex gap-2" id="starRating">
+                <span class="star submit-star-idle" data-value="1">★</span>
+                <span class="star submit-star-idle" data-value="2">★</span>
+                <span class="star submit-star-idle" data-value="3">★</span>
+                <span class="star submit-star-idle" data-value="4">★</span>
+                <span class="star submit-star-idle" data-value="5">★</span>
+              </div>
+            </div>
+            <div class="mb-6">
+              <textarea class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all resize-none"
+                id="feedbackText" rows="4" placeholder="Write your testimonial..." required></textarea>
+            </div>
+            <button type="submit"
+              class="primary-bg w-full py-3 rounded-xl text-sm font-semibold transition-all hover:opacity-90">
+              Submit Feedback
+            </button>
+            <p class="success-msg text-sm text-center mt-4 hidden" id="feedbackSuccess">
+              ✓ Testimonial submitted successfully!
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CONTACT ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="contact">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col md:flex-row shadow-2xl reveal">
+
+          <!-- Left panel -->
+          <div class="contact-left p-8 md:p-10 md:w-1/3 space-y-6 text-center md:text-left">
+            <div class="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden mb-2 border-4 border-white border-opacity-20 mx-auto md:mx-0">
+              <img src="Assets/dapa.jpeg" class="w-full h-full object-cover" alt="Profile" />
+            </div>
+            <h2 class="text-xl md:text-2xl font-bold">Let's Build Something Amazing</h2>
+            <p class="text-sm leading-relaxed opacity-90">
+              Open for freelance projects, internships, collaborations, and exciting opportunities.
+              Let's create something impactful together.
+            </p>
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center gap-3 text-sm justify-center md:justify-start">
+                <i class="fas fa-envelope"></i>
+                <span class="break-all">davasatya081206@gmail.com</span>
+              </div>
+              <div class="flex items-center gap-3 text-sm justify-center md:justify-start">
+                <i class="fas fa-location-dot"></i>
+                <span>Medan, Indonesia</span>
+              </div>
+            </div>
+            <div class="flex gap-3 pt-2 justify-center md:justify-start">
+              <a href="https://github.com/davasatya2006" target="_blank"
+                class="social-link w-10 h-10 rounded-full flex items-center justify-center transition-all text-sm">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/dava-satya-46b921371" target="_blank"
+                class="social-link w-10 h-10 rounded-full flex items-center justify-center transition-all text-sm">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://www.instagram.com/_dffastyaa_?utm_source=qr&igsh=MWdocnU1cjZ0cTRnbQ==" target="_blank"
+                class="social-link w-10 h-10 rounded-full flex items-center justify-center transition-all text-sm">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right panel -->
+          <div class="section-alt2 p-6 sm:p-8 md:p-10 flex-1">
+            <form id="contactForm">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+                <div>
+                  <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Full Name</label>
+                  <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="text"
+                    id="contactName" placeholder="Your Name" required />
+                </div>
+                <div>
+                  <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Email
+                    Address</label>
+                  <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="email"
+                    id="contactEmail" placeholder="email@gmail.com" required />
+                </div>
+              </div>
+              <div class="mb-5">
+                <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Subject</label>
+                <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="text"
+                  id="contactSubject" placeholder="Project Inquiry" required />
+              </div>
+              <div class="mb-6">
+                <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Message</label>
+                <textarea class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all resize-none"
+                  id="contactMessage" rows="5" placeholder="Tell me about your Message..." required></textarea>
+              </div>
+              <button type="submit"
+                class="primary-bg px-8 py-3 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 transition-all hover:opacity-90 w-full sm:w-auto">
+                Send Message <i class="fas fa-arrow-right text-xs"></i>
+              </button>
+              <p class="success-msg text-sm mt-4 hidden" id="contactSuccess">
+                ✓ Opening email application...
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer-bar border-t py-8 md:py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-4 text-center">
+      <div class="text-base md:text-lg font-bold on-surface">Portfolio</div>
+      <p class="muted-text text-xs md:text-sm">© 2024 Personal Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════ CERTIFICATE MODAL ══════════════════════ -->
+  <div id="certModal" class="cert-modal-overlay hidden">
+    <div class="cert-modal-box glass-card">
+      <button id="certModalClose" class="cert-modal-close" aria-label="Close">
+        <i class="fas fa-xmark"></i>
+      </button>
+
+      <button id="certModalPrev" class="cert-modal-nav cert-modal-prev" aria-label="Previous certificate">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <div class="cert-modal-content">
+        <img id="certModalImage" src="" alt="Certificate preview" class="cert-modal-image hidden" />
+        <iframe id="certModalFrame" class="cert-modal-frame hidden" title="Certificate PDF preview"></iframe>
+        <div class="cert-modal-info">
+          <h3 id="certModalTitle" class="text-lg font-semibold on-surface"></h3>
+          <span id="certModalIssuer" class="primary-color text-xs font-semibold tracking-widest uppercase"></span>
+          <div class="mt-3">
+            <a id="certModalDownload" href="#" class="primary-outline inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold border transition-colors">
+              <i class="fas fa-download text-xs"></i> Download
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <button id="certModalNext" class="cert-modal-nav cert-modal-next" aria-label="Next certificate">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script>
+    /* ============================================================
+   main.js — Portfolio.AI
+   ============================================================ */
+
+/* ── Theme Toggle ── */
+function toggleTheme() {
+  const html  = document.documentElement;
+  const icon  = document.getElementById('themeIcon');
+  const label = document.getElementById('themeLabel');
+
+  if (html.classList.contains('dark')) {
+    html.classList.replace('dark', 'light');
+    icon.className   = 'fas fa-sun text-sm';
+    label.textContent = 'Dark';
+  } else {
+    html.classList.replace('light', 'dark');
+    icon.className   = 'fas fa-moon text-sm';
+    label.textContent = 'Light';
+  }
+}
+
+/* Init icon on page load */
+(function () {
+  const icon  = document.getElementById('themeIcon');
+  const label = document.getElementById('themeLabel');
+
+  if (document.documentElement.classList.contains('dark')) {
+    icon.className   = 'fas fa-moon text-sm';
+    label.textContent = 'Light';
+  } else {
+    icon.className   = 'fas fa-sun text-sm';
+    label.textContent = 'Dark';
+  }
+})();
+
+/* ── Mobile Menu Toggle ── */
+const mobileMenuBtn  = document.getElementById('mobileMenuBtn');
+const mobileMenu      = document.getElementById('mobileMenu');
+const mobileMenuIcon  = document.getElementById('mobileMenuIcon');
+
+mobileMenuBtn.addEventListener('click', () => {
+  const isHidden = mobileMenu.classList.contains('hidden');
+  mobileMenu.classList.toggle('hidden');
+  mobileMenuIcon.className = isHidden ? 'fas fa-xmark text-lg' : 'fas fa-bars text-lg';
+});
+
+document.querySelectorAll('.mobile-nav-link').forEach(link => {
+  link.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+    mobileMenuIcon.className = 'fas fa-bars text-lg';
+  });
+});
+
+/* ── Nav Active State on Scroll ── */
+const sections = document.querySelectorAll('section[id]');
+const navLinks  = document.querySelectorAll('a.nav-link, a.mobile-nav-link');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+
+  sections.forEach(s => {
+    if (pageYOffset >= s.offsetTop - 160) {
+      current = s.getAttribute('id');
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === '#' + current) {
+      link.classList.add('active');
+    }
+  });
+});
+
+/* ── Scroll Reveal Animation (elements appear one by one) ── */
+const revealEls = document.querySelectorAll('.reveal');
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in-view');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15,
+  rootMargin: '0px 0px -60px 0px'
+});
+
+// Group reveal elements by their parent grid/row to create a staggered
+// "one by one" appearance, similar to a sequential reveal effect.
+const revealGroups = new Map();
+revealEls.forEach(el => {
+  const parent = el.parentElement;
+  if (!revealGroups.has(parent)) revealGroups.set(parent, []);
+  revealGroups.get(parent).push(el);
+});
+
+revealGroups.forEach(group => {
+  group.forEach((el, i) => {
+    el.style.transitionDelay = `${Math.min(i, 5) * 0.12}s`;
+    revealObserver.observe(el);
+  });
+});
+
+/* ── Star Rating (Feedback Form) ── */
+const stars         = document.querySelectorAll('#starRating .star');
+let   selectedRating = 0;
+
+stars.forEach((star, i) => {
+
+  star.addEventListener('mouseover', () => {
+    stars.forEach((s, j) => {
+      s.classList.toggle('active', j <= i);
+      s.style.color = j <= i ? 'gold' : '';
+    });
+  });
+
+  star.addEventListener('click', () => {
+    selectedRating = i + 1;
+    stars.forEach((s, j) => {
+      s.classList.toggle('active', j < selectedRating);
+      s.style.color = j < selectedRating ? 'gold' : '';
+    });
+  });
+
+});
+
+document.getElementById('starRating').addEventListener('mouseleave', () => {
+  stars.forEach((s, i) => {
+    s.classList.toggle('active', i < selectedRating);
+    s.style.color = i < selectedRating ? 'gold' : '';
+  });
+});
+
+/* ── Feedback Form Submit ── */
+document.getElementById('feedbackForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+
+  if (selectedRating === 0) {
+    alert('Please select a rating first.');
+    return;
+  }
+
+  const name     = document.getElementById('feedbackName').value.trim();
+  const text     = document.getElementById('feedbackText').value.trim();
+  const initials = name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2);
+  const starsHtml = '★'.repeat(selectedRating);
+
+  const card = document.createElement('div');
+  card.className = 'review-card glass-card';
+  card.innerHTML = `
+    <div class="flex items-center gap-4 mb-4">
+      <div class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">${initials}</div>
+      <div>
+        <p class="font-semibold on-surface text-sm">${name}</p>
+        <p class="muted-text text-xs">Guest</p>
+      </div>
+    </div>
+    <p class="muted-text text-sm leading-relaxed mb-3">${text}</p>
+    <div class="rating-stars-disp text-lg">${starsHtml}</div>
+  `;
+
+  document.getElementById('reviewsContainer').prepend(card);
+
+  const msg = document.getElementById('feedbackSuccess');
+  msg.classList.remove('hidden');
+  setTimeout(() => msg.classList.add('hidden'), 3000);
+
+  this.reset();
+  selectedRating = 0;
+  stars.forEach(s => {
+    s.classList.remove('active');
+    s.style.color = '';
+  });
+});
+
+/* ── Certificate Modal Viewer ── */
+const certCards       = document.querySelectorAll('.cert-card');
+const certModal        = document.getElementById('certModal');
+const certImage        = document.getElementById('certModalImage');
+const certFrame        = document.getElementById('certModalFrame');
+const certTitle        = document.getElementById('certModalTitle');
+const certIssuer       = document.getElementById('certModalIssuer');
+const certCloseBtn     = document.getElementById('certModalClose');
+const certPrevBtn      = document.getElementById('certModalPrev');
+const certNextBtn      = document.getElementById('certModalNext');
+const certDownloadBtn  = document.getElementById('certModalDownload');
+
+const certData = Array.from(certCards).map(card => ({
+  file:   card.dataset.certImage,
+  title:  card.dataset.certTitle,
+  issuer: card.dataset.certIssuer,
+}));
+
+let currentCertIndex = 0;
+
+function isPdf(filePath) {
+  return /\.pdf$/i.test(filePath || '');
+}
+
+function openCertModal(index) {
+  if (!certData.length) return;
+  currentCertIndex = (index + certData.length) % certData.length;
+  const cert = certData[currentCertIndex];
+
+  if (isPdf(cert.file)) {
+    certFrame.src = cert.file;
+    certFrame.classList.remove('hidden');
+    certImage.classList.add('hidden');
+    certImage.removeAttribute('src');
+  } else {
+    certImage.src = cert.file;
+    certImage.alt = cert.title;
+    certImage.classList.remove('hidden');
+    certFrame.classList.add('hidden');
+    certFrame.removeAttribute('src');
+  }
+
+  certTitle.textContent  = cert.title;
+  certIssuer.textContent = cert.issuer;
+  certDownloadBtn.href   = cert.file;
+  certDownloadBtn.setAttribute('download', '');
+
+  certModal.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCertModal() {
+  certModal.classList.add('hidden');
+  document.body.style.overflow = '';
+  certFrame.removeAttribute('src');
+}
+
+function showNextCert() {
+  openCertModal(currentCertIndex + 1);
+}
+
+function showPrevCert() {
+  openCertModal(currentCertIndex - 1);
+}
+
+certCards.forEach((card, i) => {
+  card.addEventListener('click', () => openCertModal(i));
+  card.setAttribute('tabindex', '0');
+  card.setAttribute('role', 'button');
+  card.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openCertModal(i);
+    }
+  });
+});
+
+certCloseBtn.addEventListener('click', closeCertModal);
+certNextBtn.addEventListener('click', showNextCert);
+certPrevBtn.addEventListener('click', showPrevCert);
+
+certModal.addEventListener('click', (e) => {
+  if (e.target === certModal) closeCertModal();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (certModal.classList.contains('hidden')) return;
+  if (e.key === 'Escape')      closeCertModal();
+  if (e.key === 'ArrowRight')  showNextCert();
+  if (e.key === 'ArrowLeft')   showPrevCert();
+});
+
+/* ── Contact Form Submit ── */
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+
+  const name    = document.getElementById('contactName').value;
+  const email   = document.getElementById('contactEmail').value;
+  const subject = document.getElementById('contactSubject').value;
+  const message = document.getElementById('contactMessage').value;
+
+  const body = `Name: ${name}\n\nEmail: ${email}\n\nMessage:\n${message}`;
+
+  window.location.href =
+    `mailto:hello@portfolio.ai?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+  const msg = document.getElementById('contactSuccess');
+  msg.classList.remove('hidden');
+  setTimeout(() => msg.classList.add('hidden'), 3000);
+});
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+  <title>Daffa Satya Irwansyah | Backend Developer Portfolio</title>
+
+  <!-- ══════════════════════ SEO META TAGS ══════════════════════ -->
+  <meta name="description"
+    content="Portfolio resmi Daffa Satya Irwansyah, mahasiswa Informatika di Universitas Satya Terra Bhinneka dan Backend Developer dengan keahlian MySQL, JavaScript, Python, serta Microsoft Office. Lihat proyek, sertifikat, dan perjalanan akademik di sini." />
+  <meta name="keywords"
+    content="Daffa Satya Irwansyah, Backend Developer, Portfolio Mahasiswa Informatika, MySQL Developer, JavaScript Developer, Python Developer, Universitas Satya Terra Bhinneka, Web Developer Medan" />
+  <meta name="author" content="Daffa Satya Irwansyah" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Daffa Satya Irwansyah | Backend Developer Portfolio" />
+  <meta property="og:description"
+    content="Mahasiswa Informatika dan Backend Developer dengan keahlian MySQL, JavaScript, Python, dan Microsoft Office. Jelajahi proyek dan pencapaian akademik saya." />
+  <meta property="og:image" content="Assets/dapa.jpeg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="Assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="Assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="Assets/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="Assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#006162" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            /* Dark tokens */
+            "dm-bg": "#181c1e",
+            "dm-surface": "#1d2123",
+            "dm-surface-high": "#282b2d",
+            "dm-surface-highest": "#333739",
+            "dm-border": "rgba(190,201,200,0.15)",
+            "dm-primary": "#89d3d4",
+            "dm-primary-dim": "#a5eff0",
+            "dm-on-primary": "#002020",
+            "dm-text": "#eef1f3",
+            "dm-muted": "#bec9c8",
+            "dm-accent": "#2c7a7b",
+            "dm-tertiary": "#ffb693",
+            /* Light tokens */
+            "lm-bg": "#f0f7f7",
+            "lm-surface": "#ffffff",
+            "lm-surface-high": "#e8f4f4",
+            "lm-surface-highest": "#d4ecec",
+            "lm-border": "rgba(0,97,98,0.15)",
+            "lm-primary": "#006162",
+            "lm-primary-dim": "#004f50",
+            "lm-on-primary": "#ffffff",
+            "lm-text": "#0a1a1a",
+            "lm-muted": "#4a6a6b",
+            "lm-accent": "#cce8e8",
+            "lm-tertiary": "#8b4513",
+          },
+          fontFamily: { sans: ["Inter", "sans-serif"] },
+          maxWidth: { "7xl": "1200px" },
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NavBar WEB -->
+  <nav class="nav-bar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 h-16 md:h-20 flex justify-between items-center gap-4">
+      <div class="text-lg md:text-xl font-bold primary-color tracking-tight">DS</div>
+
+      <div class="hidden md:flex items-center gap-6 lg:gap-8">
+        <a class="nav-link" href="#about" id="nav-about">About</a>
+        <a class="nav-link" href="#skills" id="nav-skills">Skills</a>
+        <a class="nav-link" href="#education" id="nav-education">Education</a>
+        <a class="nav-link active" href="#work" id="nav-work">Project</a>
+        <a class="nav-link" href="#certificates" id="nav-certificates">Certificates</a>
+        <a class="nav-link" href="#feedback" id="nav-feedback">Testimonials</a>
+        <a class="nav-link" href="#contact" id="nav-contact">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-2 md:gap-3">
+        <button class="mode-toggle" id="themeToggle" onclick="toggleTheme()">
+          <i class="fas fa-moon text-sm" id="themeIcon"></i>
+          <span id="themeLabel" class="hidden sm:inline">Dark</span>
+        </button>
+        <button class="mobile-menu-btn md:hidden" id="mobileMenuBtn" aria-label="Toggle menu">
+          <i class="fas fa-bars text-lg" id="mobileMenuIcon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu hidden md:hidden" id="mobileMenu">
+      <a class="mobile-nav-link" href="#about">About</a>
+      <a class="mobile-nav-link" href="#skills">Skills</a>
+      <a class="mobile-nav-link" href="#education">Education</a>
+      <a class="mobile-nav-link" href="#work">Project</a>
+      <a class="mobile-nav-link" href="#certificates">Certificates</a>
+      <a class="mobile-nav-link" href="#feedback">Testimonials</a>
+      <a class="mobile-nav-link" href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+
+    <!-- Hero -->
+    <section
+      class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-14 md:py-20 min-h-[auto] md:min-h-[820px] flex flex-col md:flex-row items-center gap-10 md:gap-16"
+      id="about">
+      <div class="flex-1 space-y-5 md:space-y-6 fade-up text-center md:text-left">
+        <span class="primary-color text-xs font-semibold tracking-[0.2em] uppercase">
+          Student at Private college
+        </span>
+        <h1
+          class="text-3xl sm:text-4xl md:text-5xl font-bold on-surface leading-tight max-w-xl mx-auto md:mx-0 hero-name"
+          style="letter-spacing:-0.02em">
+          Daffa Satya Irwansyah
+        </h1>
+
+        <div class="role-badge inline-flex items-center gap-3 mx-auto md:mx-0">
+          <span class="role-badge-line"></span>
+          <span class="role-badge-text">
+            <i class="fas fa-code text-xs"></i> Frontend Developer
+          </span>
+          <span class="role-badge-line"></span>
+        </div>
+
+        <p class="text-base md:text-lg muted-text max-w-lg leading-relaxed mx-auto md:mx-0">
+          Turning ideas into digital solutions.
+          I am Daffa Satya Irwansyah, an Informatics student at Satya Terra Bhinneka University with a strong interest
+          in software development, web technologies, and information systems. This portfolio reflects my academic
+          journey, technical skills, and passion for creating impactful technology.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 pt-2 justify-center md:justify-start">
+          <a href="#work"
+            class="primary-bg px-8 py-3 rounded-lg text-sm font-semibold shadow-lg transition-all hover:shadow-xl text-center">
+            View Projects
+          </a>
+          <a href="Assets/CV-Daffa.pdf" download
+            class="primary-outline px-8 py-3 rounded-lg text-sm font-semibold border transition-colors text-center">
+            Download CV
+          </a>  
+        </div>
+      </div>
+
+      <div class="flex-1 w-full flex justify-center md:justify-end fade-up delay-2">
+        <div class="relative w-full max-w-xs sm:max-w-sm md:max-w-md rounded-xl overflow-hidden shadow-2xl"
+          style="aspect-ratio:4/5">
+          <img class="w-full h-full object-cover transition-all duration-700" style="filter:grayscale(20%)"
+            onmouseover="this.style.filter='none'" onmouseout="this.style.filter='grayscale(20%)'" src="Assets/dapa.jpeg" />
+          <div class="absolute inset-0"
+            style="background: linear-gradient(to top, rgba(0,0,0,0.35) 0%, transparent 60%)"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ SKILLS / TECH STACK ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="skills">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2 text-center reveal">Skills &amp; Tech Stack</h2>
+        <p class="muted-text text-sm md:text-base text-center mb-12 md:mb-16 reveal">Tools and technologies I work with.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6">
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fas fa-database text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">MySQL</h3>
+            <p class="muted-text text-xs">Database Management</p>
+          </div>
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fab fa-js text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">JavaScript</h3>
+            <p class="muted-text text-xs">Web Scripting</p>
+          </div>
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fab fa-python text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">Python</h3>
+            <p class="muted-text text-xs">Programming Language</p>
+          </div>
+
+          <div class="skill-card glass-card rounded-xl p-6 md:p-8 flex flex-col items-center text-center reveal">
+            <div class="skill-icon-bg w-14 h-14 md:w-16 md:h-16 rounded-2xl flex items-center justify-center mb-4">
+              <i class="fas fa-file-excel text-2xl md:text-3xl"></i>
+            </div>
+            <h3 class="font-semibold on-surface text-sm md:text-base mb-1">Microsoft Office</h3>
+            <p class="muted-text text-xs">Excel &amp; Word</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ EDUCATION ══════════════════════ -->
+    <section class="section-alt2 py-14 md:py-20" id="education">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2 reveal">Education Journey</h2>
+        <p class="muted-text text-sm md:text-base mb-12 md:mb-16 reveal">A timeline of my academic path and milestones.
+        </p>
+
+        <div class="relative timeline-line ml-3 sm:ml-4 md:ml-0 pl-6 sm:pl-8">
+
+          <div class="mb-10 md:mb-12 relative reveal">
+            <div
+              class="absolute timeline-dot-active w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5">
+            </div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Private College</h3>
+              <span
+                class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2025
+                – Present</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">Universitas Satya Terra
+              Bhinneka</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              An active student majoring in Informatics, focusing on software development and technology innovation.
+            </p>
+          </div>
+
+          <div class="mb-10 md:mb-12 relative reveal">
+            <div
+              class="absolute timeline-dot w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5">
+            </div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Private Islamic Senior High School</h3>
+              <span
+                class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2022
+                – 2025</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">MAS Pon-pes Tahfidz Darul
+              Quran</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              Continued education at an Islamic boarding school, balancing religious studies with academic growth.
+            </p>
+          </div>
+
+          <div class="mb-10 md:mb-12 relative reveal">
+            <div
+              class="absolute timeline-dot w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5">
+            </div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Junior High School</h3>
+              <span
+                class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2019
+                – 2022</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">Amanah Tahfidzul Quran</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              Began foundational religious and academic education at this institution.
+            </p>
+          </div>
+
+          <div class="relative reveal">
+            <div
+              class="absolute timeline-dot w-3.5 h-3.5 md:w-4 md:h-4 rounded-full -left-[1.7rem] sm:-left-10 top-1.5">
+            </div>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-1">
+              <h3 class="text-lg md:text-xl font-semibold on-surface">Elementary School</h3>
+              <span
+                class="date-badge text-xs font-medium px-3 py-1 rounded-lg border self-start md:self-auto whitespace-nowrap">2013
+                – 2019</span>
+            </div>
+            <p class="primary-color text-xs font-semibold uppercase tracking-widest mb-2">SDN 060948</p>
+            <p class="muted-text text-sm leading-relaxed max-w-2xl">
+              Started formal education with consistently good academic achievements.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════ WORK ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="work">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-8 md:mb-10 reveal">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-1">Featured Work</h2>
+            <p class="muted-text text-sm md:text-base">A selection of recent design and development projects.</p>
+          </div>
+        </div>
+
+        <!--
+          PROJECT GRID — auto-adaptive layout.
+          The layout adjusts itself automatically based on how many
+          ".project-card" items exist inside #projectGrid:
+            • 1 project  -> centered, single large card
+            • 2 projects -> centered, two large cards side by side
+            • 3+ projects -> standard responsive grid
+          Just copy a ".project-card" block and paste it before the
+          closing </div> below — main.js detects the new count and
+          switches the layout automatically. No manual class changes needed.
+        -->
+        <div class="project-grid" id="projectGrid">
+
+          <!-- Project cards -->
+          <div class="project-card glass-card rounded-xl overflow-hidden flex flex-col h-full reveal">
+            <div class="aspect-video overflow-hidden">
+              <img
+                class="w-full h-full object-cover opacity-90 hover:opacity-100 hover:scale-105 transition-all duration-500"
+                src="Assets/backgroundMental.jpeg" alt="Mental Health Web App" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col flex-1 space-y-3">
+              <h3 class="font-semibold on-surface text-base md:text-lg">Mental Health Awareness Site</h3>
+              <p class="muted-text text-sm flex-1">Informational website raising awareness about mental health,
+                featuring resources and supportive content for visitors.</p>
+              <a href="https://kevinarcharios.github.io/Mental-Health" target="_blank" rel="noopener"
+                class="primary-bg inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold w-fit transition-all hover:opacity-90">
+                View Project <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card glass-card rounded-xl overflow-hidden flex flex-col h-full reveal">
+            <div class="aspect-video overflow-hidden">
+              <img
+                class="w-full h-full object-cover opacity-90 hover:opacity-100 hover:scale-105 transition-all duration-500"
+                src="Assets/WebOrangutan.png" alt="Orangutan Conservation Web" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col flex-1 space-y-3">
+              <h3 class="font-semibold on-surface text-base md:text-lg">Orangutan Conservation Web</h3>
+              <p class="muted-text text-sm flex-1">Minimalist informational website highlighting orangutan conservation
+                efforts and environmental awareness.</p>
+              <a href="https://davasatya2006.github.io/web-orangutan/" target="_blank" rel="noopener"
+                class="primary-bg inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold w-fit transition-all hover:opacity-90">
+                View Project <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <!--
+          ░░░ TEMPLATE: copy this block to add a new project ░░░ 
+          <div class="project-card glass-card rounded-xl overflow-hidden flex flex-col h-full reveal">
+            <div class="aspect-video overflow-hidden">
+              <img class="w-full h-full object-cover opacity-90 hover:opacity-100 hover:scale-105 transition-all duration-500"
+                src="Assets/your-image.jpg" alt="Project Name" />
+            </div>
+            <div class="p-5 md:p-6 flex flex-col flex-1 space-y-3">
+              <h3 class="font-semibold on-surface text-base md:text-lg">Project Name</h3>
+              <p class="muted-text text-sm flex-1">Short project description goes here.</p>
+              <a href="https://your-project-link.com" target="_blank" rel="noopener"
+                class="primary-bg inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-semibold w-fit transition-all hover:opacity-90">
+                View Project <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+          -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CERTIFICATES ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="certificates">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2 text-center reveal">Professional Certifications
+        </h2>
+        <p class="muted-text text-sm text-center mb-10 reveal">Click a certificate to view it in full size.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6" id="certGrid">
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal" data-cert-index="0"
+            data-cert-image="Assets/Sertifikat-MOS.pdf" data-cert-title="Sertifikat MOS" data-cert-issuer="Issued 2026">
+            <div class="cert-card-bg" style="background-image:url('Assets/Sertifikat-MOS.jpg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <h3 class="text-base font-semibold mb-1">Microsoft Office Specialist certificate (MOS)</h3>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2026</span>
+            </div>
+          </div>
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal" data-cert-index="1"
+            data-cert-image="Assets/sertifikat-hangker.jpeg" data-cert-title="Sertifikat Web Design"
+            data-cert-issuer="Issued 2026">
+            <div class="cert-card-bg" style="background-image:url('Assets/sertifikat-hangker.jpeg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <h3 class="text-base font-semibold mb-1">Sertifikat Web Design</h3>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2026</span>
+            </div>
+          </div>
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal" data-cert-index="2"
+            data-cert-image="Assets/Sertifikat-SDGs-Kesehatan.pdf" data-cert-title="Sertifikat SDGs Kesehatan"
+            data-cert-issuer="Issued 2026">
+            <div class="cert-card-bg" style="background-image:url('Assets/Sertifikat-SDGs-Kesehatan.jpg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <h3 class="text-base font-semibold mb-1">Sertifikat SDGs Kesehatan</h3>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2026</span>
+            </div>
+          </div>
+
+          <div class="cert-card cert-card-photo glass-card rounded-xl cursor-pointer reveal" data-cert-index="3"
+            data-cert-image="Assets/Sertifikat-SDGs-pendidikan.pdf" data-cert-title="Sertifikat SDGs Pendidikan"
+            data-cert-issuer="Issued 2026">
+            <div class="cert-card-bg" style="background-image:url('Assets/Sertifikat-SDGs-pendidikan.jpg')"></div>
+            <div class="cert-card-overlay"></div>
+            <div class="cert-card-body">
+              <h3 class="text-base font-semibold mb-1">Sertifikat SDGs Pendidikan</h3>
+              <span class="cert-card-badge text-xs font-semibold tracking-widest uppercase">Issued 2026</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ FEEDBACK & REVIEWS ══════════════════════ -->
+    <section class="section-alt2 py-14 md:py-20" id="feedback">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+
+        <div class="text-center mb-10 md:mb-12 reveal">
+          <div class="section-title-star text-2xl md:text-3xl mb-2">★★★★★</div>
+          <h2 class="text-2xl md:text-3xl font-semibold on-surface mb-2">Testimonials</h2>
+          <p class="muted-text text-sm md:text-base">What do people say about me.
+          </p>
+        </div>
+
+        <!-- Stats -->
+        <div class="flex justify-center gap-4 md:gap-5 flex-wrap mb-12 md:mb-14 reveal">
+          <div class="stat-card glass-card rounded-2xl">
+            <p class="text-2xl md:text-3xl font-bold primary-color mb-1">4.9</p>
+            <span class="muted-text text-sm">Rating</span>
+          </div>
+          <div class="stat-card glass-card rounded-2xl">
+            <p class="text-2xl md:text-3xl font-bold primary-color mb-1">2</p>
+            <span class="muted-text text-sm">Projects</span>
+          </div>
+          <div class="stat-card glass-card rounded-2xl">
+            <p class="text-2xl md:text-3xl font-bold primary-color mb-1">100%</p>
+            <span class="muted-text text-sm">Commitment</span>
+          </div>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 mb-12 md:mb-14" id="reviewsContainer">
+
+          <div class="review-card glass-card reveal">
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
+                BP</div>
+              <div>
+                <p class="font-semibold on-surface text-sm">Topri Karli Simamora</p>
+                <p class="muted-text text-xs">Rekan Pembuatan Website Orangutan</p>
+              </div>
+            </div>
+            <p class="muted-text text-sm leading-relaxed mb-3">
+              Daffa adalah mahasiswa yang rajin dan punya rasa ingin tahu tinggi. kerja sama tim yang dia miliki cukup tinggi sehingga nyaman ketika bekerja sama dengannya.
+            </p>
+            <div class="rating-stars-disp text-lg">★★★★★</div>
+          </div>
+
+          <div class="review-card glass-card reveal">
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
+                RF</div>
+              <div>
+                <p class="font-semibold on-surface text-sm">Willi Iskandar Situmeang</p>
+                <p class="muted-text text-xs">Rekan Lomba Web Design</p>
+              </div>
+            </div>
+            <p class="muted-text text-sm leading-relaxed mb-3">
+              Kerja sama dengan Daffa selalu lancar. Dia komunikatif dan selalu menyelesaikan bagiannya tepat waktu
+              saat kita garap proyek bersama. Berkat dari kerja samanya kami berhasil meraih juara 2 pada lomba web design.
+            </p>
+            <div class="rating-stars-disp text-lg">★★★★★</div>
+          </div>
+
+          <div class="review-card glass-card reveal">
+            <div class="flex items-center gap-4 mb-4">
+              <div
+                class="avatar-bg w-12 h-12 rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0">
+                SA</div>
+              <div>
+                <p class="font-semibold on-surface text-sm">Arifin Azrai</p>
+                <p class="muted-text text-xs">Teman Main bareng Game</p>
+              </div>
+            </div>
+            <p class="muted-text text-sm leading-relaxed mb-3">
+              Daffa selalu siap membantu teman yang kesulitan untuk mencapai Rank Immortal. Berkat bantuan darinya, saya berhasil mencapai Rank Immortal pertama saya di game Mobile Legend. Dia teman mabar yang sangat bisa saya andalkan.
+            </p>
+            <div class="rating-stars-disp text-lg">★★★★★</div>
+          </div>
+
+        </div>
+
+        <!-- Feedback Form -->
+        <div class="max-w-2xl mx-auto glass-card rounded-2xl p-6 sm:p-8 md:p-10 reveal">
+          <h3 class="text-lg md:text-xl font-semibold on-surface text-center mb-7">Leave a Testimonial</h3>
+          <form id="feedbackForm">
+            <div class="mb-5">
+              <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="text"
+                id="feedbackName" placeholder="Your name" required />
+            </div>
+            <div class="mb-5">
+              <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-3">Your Rating</label>
+              <div class="flex gap-2" id="starRating">
+                <span class="star submit-star-idle" data-value="1">★</span>
+                <span class="star submit-star-idle" data-value="2">★</span>
+                <span class="star submit-star-idle" data-value="3">★</span>
+                <span class="star submit-star-idle" data-value="4">★</span>
+                <span class="star submit-star-idle" data-value="5">★</span>
+              </div>
+            </div>
+            <div class="mb-6">
+              <textarea class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all resize-none"
+                id="feedbackText" rows="4" placeholder="Write your testimonial..." required></textarea>
+            </div>
+            <button type="submit"
+              class="primary-bg w-full py-3 rounded-xl text-sm font-semibold transition-all hover:opacity-90">
+              Submit Feedback
+            </button>
+            <p class="success-msg text-sm text-center mt-4 hidden" id="feedbackSuccess">
+              ✓ Testimonial submitted successfully!
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CONTACT ══════════════════════ -->
+    <section class="section-alt py-14 md:py-20" id="contact">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col md:flex-row shadow-2xl reveal">
+
+          <!-- Left panel -->
+          <div class="contact-left p-8 md:p-10 md:w-1/3 space-y-6 text-center md:text-left">
+            <div
+              class="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden mb-2 border-4 border-white border-opacity-20 mx-auto md:mx-0">
+              <img src="Assets/dapa.jpeg" class="w-full h-full object-cover" alt="Profile" />
+            </div>
+            <h2 class="text-xl md:text-2xl font-bold">Let's Build Something Amazing</h2>
+            <p class="text-sm leading-relaxed opacity-90">
+              Open for freelance projects, internships, collaborations, and exciting opportunities.
+              Let's create something impactful together.
+            </p>
+            <div class="space-y-4 pt-2">
+              <div class="flex items-center gap-3 text-sm justify-center md:justify-start">
+                <i class="fas fa-envelope"></i>
+                <span class="break-all">davasatya081206@gmail.com</span>
+              </div>
+              <div class="flex items-center gap-3 text-sm justify-center md:justify-start">
+                <i class="fas fa-location-dot"></i>
+                <span>Medan, Indonesia</span>
+              </div>
+            </div>
+            <div class="flex gap-3 pt-2 justify-center md:justify-start">
+              <a href="https://github.com/davasatya2006" target="_blank"
+                class="social-link w-10 h-10 rounded-full flex items-center justify-center transition-all text-sm">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/dava-satya-46b921371" target="_blank"
+                class="social-link w-10 h-10 rounded-full flex items-center justify-center transition-all text-sm">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://www.instagram.com/_dffastyaa_?utm_source=qr&igsh=MWdocnU1cjZ0cTRnbQ==" target="_blank"
+                class="social-link w-10 h-10 rounded-full flex items-center justify-center transition-all text-sm">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right panel -->
+          <div class="section-alt2 p-6 sm:p-8 md:p-10 flex-1">
+            <form id="contactForm">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+                <div>
+                  <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Full Name</label>
+                  <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="text"
+                    id="contactName" placeholder="Your Name" required />
+                </div>
+                <div>
+                  <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Email
+                    Address</label>
+                  <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="email"
+                    id="contactEmail" placeholder="email@gmail.com" required />
+                </div>
+              </div>
+              <div class="mb-5">
+                <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Subject</label>
+                <input class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all" type="text"
+                  id="contactSubject" placeholder="Project Inquiry" required />
+              </div>
+              <div class="mb-6">
+                <label class="block muted-text text-xs font-semibold uppercase tracking-widest mb-2">Message</label>
+                <textarea class="input-bg w-full px-4 py-3 rounded-xl border text-sm transition-all resize-none"
+                  id="contactMessage" rows="5" placeholder="Tell me about your Message..." required></textarea>
+              </div>
+              <button type="submit"
+                class="primary-bg px-8 py-3 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 transition-all hover:opacity-90 w-full sm:w-auto">
+                Send Message <i class="fas fa-arrow-right text-xs"></i>
+              </button>
+              <p class="success-msg text-sm mt-4 hidden" id="contactSuccess">
+                ✓ Opening email application...
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer-bar border-t py-8 md:py-10">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-3 md:gap-4 text-center">
+      <div class="text-base md:text-lg font-bold on-surface">DS</div>
+      <p class="muted-text text-xs md:text-sm" > ©
+        <span id="year"></span> Daffa Satya Irwansyah. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════ CERTIFICATE MODAL ══════════════════════ -->
+  <div id="certModal" class="cert-modal-overlay hidden">
+    <div class="cert-modal-box glass-card">
+      <button id="certModalClose" class="cert-modal-close" aria-label="Close">
+        <i class="fas fa-xmark"></i>
+      </button>
+
+      <button id="certModalPrev" class="cert-modal-nav cert-modal-prev" aria-label="Previous certificate">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <div class="cert-modal-content">
+        <img id="certModalImage" src="" alt="Certificate preview" class="cert-modal-image hidden" />
+        <iframe id="certModalFrame" class="cert-modal-frame hidden" title="Certificate PDF preview"></iframe>
+        <div class="cert-modal-info">
+          <h3 id="certModalTitle" class="text-lg font-semibold on-surface"></h3>
+          <span id="certModalIssuer" class="primary-color text-xs font-semibold tracking-widest uppercase"></span>
+          <div class="mt-3">
+            <a id="certModalDownload" href="#"
+              class="primary-outline inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold border transition-colors">
+              <i class="fas fa-download text-xs"></i> Download
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <button id="certModalNext" class="cert-modal-nav cert-modal-next" aria-label="Next certificate">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>
